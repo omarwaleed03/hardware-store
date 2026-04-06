@@ -1,0 +1,35 @@
+.homepage {
+    background-color: #eaeded; /* Amazon background */
+    min-height: 100vh;
+    padding: 20px 0;
+}
+
+.home-container {
+    width: 90%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+@media (max-width: 1200px) {
+    .products {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 800px) {
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .products {
+        grid-template-columns: 1fr;
+    }
+}
